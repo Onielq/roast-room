@@ -1,0 +1,65 @@
+{
+  "cruxes": [
+    {
+      "question": "Who is the first paying customer?",
+      "sides": [
+        {
+          "position": "Individual buyer with urgent plot decision",
+          "seats": [
+            "Graham",
+            "Gary V"
+          ]
+        },
+        {
+          "position": "Professional or institutional repeat buyer",
+          "seats": [
+            "Hormozi",
+            "Bezos",
+            "Buffett"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What is the moat?",
+      "sides": [
+        {
+          "position": "Data rights, evidence graph and workflow",
+          "seats": [
+            "Bezos",
+            "Naval",
+            "Wickman"
+          ]
+        },
+        {
+          "position": "Distribution, audience and liquidity",
+          "seats": [
+            "Gary V"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "What should be monetised first?",
+      "sides": [
+        {
+          "position": "Fixed-scope paid due-diligence report",
+          "seats": [
+            "Graham",
+            "Hormozi"
+          ]
+        },
+        {
+          "position": "Recurring B2B intelligence workflow",
+          "seats": [
+            "Bezos",
+            "Buffett",
+            "Naval"
+          ]
+        }
+      ]
+    }
+  ],
+  "unanimous": false,
+  "note": "The room agrees on owning the intelligence core but disagrees on the first payer, monetisation wedge and what becomes defensible."
+}
