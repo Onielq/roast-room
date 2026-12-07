@@ -6,7 +6,7 @@
 
 **The call:** Choose **B: own the intelligence core and partner for upstream data and downstream regulated services.** Do not scale the full platform or claim a complete verified property profile until source rights, paid demand and evidence quality are demonstrated.
 
-Option scores: A 4.1 · B 8.5 · C 6.8 · Support for the resolution 8.1/10 · Confidence 7/10 · Spread 1 · Vote: 2 endorse, 6 amend, 0 dissent.
+Option scores: A 4.4 · B 8.5 · C 6.8 · Support for the resolution 8.3/10 · Confidence 7/10 · Spread 1 · Vote: 2 endorse, 6 amend, 0 dissent.
 
 WAIT applies because the preferred strategy is strong but prerequisites are not met: commercial data rights are unresolved, the development feed is not connected, full market feeds are not live, and no customer willingness-to-pay or unit economics are supplied. Revisit by 31 January 2027.
 
@@ -24,7 +24,7 @@ WAIT applies because the preferred strategy is strong but prerequisites are not 
 | Naval | 2 | Yes | 5 | 9 | 7 | 9 | Yes | Own the evidence graph, not the labour of checking every plot forever. |
 
 Math:
-- A: (2x4 + 3x4 + 3x5 + 2x6 + 1x4 + 1x3 + 2x3 + 2x5) / 16 = 4.3
+- A: (2x4 + 3x4 + 3x5 + 2x6 + 1x4 + 1x3 + 2x3 + 2x5) / 16 = 4.4
 - B: (2x9 + 3x9 + 3x8 + 2x8 + 1x8 + 1x8 + 2x8 + 2x9) / 16 = 8.5
 - C: (2x6 + 3x6 + 3x7 + 2x8 + 1x7 + 1x7 + 2x7 + 2x7) / 16 = 6.8
 
