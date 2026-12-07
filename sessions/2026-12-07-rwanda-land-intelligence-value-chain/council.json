@@ -1,0 +1,69 @@
+{
+  "title": "Rwanda Land Intelligence value chain",
+  "decision": "Choose the value-chain position Taiseel should own first, and map how value moves from raw evidence to a paid property decision.",
+  "mode": "full",
+  "options": [
+    {
+      "id": "A",
+      "label": "Own the whole value chain"
+    },
+    {
+      "id": "B",
+      "label": "Own intelligence core, partner edges"
+    },
+    {
+      "id": "C",
+      "label": "Focus on listings marketplace"
+    }
+  ],
+  "weights": {
+    "bezos": {
+      "weight": 2,
+      "reason": "Long-term strategic position and reversibility."
+    },
+    "graham": {
+      "weight": 3,
+      "reason": "Customer demand and narrow wedge are central."
+    },
+    "hormozi": {
+      "weight": 3,
+      "reason": "Offer, payer, price and unit economics are central."
+    },
+    "garyvee": {
+      "weight": 2,
+      "reason": "Distribution and attention affect marketplace liquidity."
+    },
+    "martell": {
+      "weight": 1,
+      "reason": "Founder capacity is affected but not the main question."
+    },
+    "wickman": {
+      "weight": 1,
+      "reason": "Operating model matters, but startup demand comes first."
+    },
+    "buffett": {
+      "weight": 2,
+      "reason": "Data rights, capital intensity and downside are material."
+    },
+    "naval": {
+      "weight": 2,
+      "reason": "Ownership of the compounding asset is central."
+    }
+  },
+  "seats": [
+    "bezos",
+    "graham",
+    "hormozi",
+    "garyvee",
+    "martell",
+    "wickman",
+    "buffett",
+    "naval"
+  ],
+  "brief": "Early-stage Rwanda land/property intelligence platform. Current repo shows real GIS integrations but material source-permission, development-feed and market-data gaps. Decide what value chain to own first; do not assume demand.",
+  "assumptions": [
+    "No customer willingness-to-pay or CAC data supplied.",
+    "Official source rights are not yet confirmed for all connected datasets.",
+    "Kigali is the initial commercial wedge; Bugesera is a pilot geography."
+  ]
+}
