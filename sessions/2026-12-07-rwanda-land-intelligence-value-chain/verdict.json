@@ -1,0 +1,104 @@
+{
+  "label": "WAIT",
+  "call": "Choose B: own the intelligence core and partner for upstream data and downstream regulated services. Do not scale until source rights, paid demand and evidence quality are demonstrated.",
+  "recommended": "B",
+  "why": [
+    {
+      "point": "The map is a surface; the buyer outcome is a better property decision.",
+      "seat": "Bezos",
+      "framework": "Start with the customer and work backwards"
+    },
+    {
+      "point": "The first product should be one narrow paid report, delivered manually.",
+      "seat": "Graham",
+      "framework": "Do things that don't scale"
+    },
+    {
+      "point": "The defensible asset is the lawful, corrected evidence graph and repeat workflow, not raw public data.",
+      "seat": "Naval",
+      "framework": "Specific knowledge and leverage"
+    }
+  ],
+  "minority": {
+    "seat": "Gary V",
+    "quote": "Use useful education to earn attention, but never let content outrun evidence.",
+    "would_have_to_be_true": "A broad consumer audience would need to convert into qualified paid demand at low cost."
+  },
+  "next_steps": [
+    {
+      "when": "This week",
+      "action": "Offer a fixed-scope manual UPI evidence report to 15 qualified prospects using only permitted sources."
+    },
+    {
+      "when": "By 10 January 2027",
+      "action": "Complete source-rights register and 30-case evidence audit."
+    },
+    {
+      "when": "By 31 January 2027",
+      "action": "Decide launch, reshape or stop using conversion, margin, repeat use, error rate and permissions."
+    }
+  ],
+  "kill_criteria": "Stop or reshape if essential rights cannot be secured, fewer than 3 of 15 qualified prospects pay, critical identity errors recur, or delivery economics remain negative after two iterations.",
+  "conditions": [
+    "Written commercial-use rights for essential sources.",
+    "10 paid cases in one narrow segment.",
+    "30-case audit with zero critical parcel identity errors and a correction path.",
+    "Positive contribution margin after full delivery and acquisition cost.",
+    "Three professional prospects show repeat-use frequency or agree to a pilot."
+  ],
+  "fights": [
+    {
+      "crux": "Who is the first paying customer?",
+      "story": "Graham argued for an imminent buyer; Bezos and Hormozi argued for professional repeat users. Resolution: test buyers first and professionals in parallel."
+    },
+    {
+      "crux": "What is the moat?",
+      "story": "Gary V emphasized distribution. The others argued that attention is a channel, while the moat candidate is permissioned, corrected evidence and workflow."
+    },
+    {
+      "crux": "What should be monetised first?",
+      "story": "Paid reports are the learning wedge; recurring professional workflows are the unproven destination."
+    }
+  ],
+  "amendments": [
+    {
+      "seat": "Bezos",
+      "amendment": "Measure whether the report changes the customer's decision.",
+      "adopted": true,
+      "reason": "Outcome is stronger evidence than report purchase alone."
+    },
+    {
+      "seat": "Graham",
+      "amendment": "Keep the first ten cases founder-led and narrow.",
+      "adopted": true,
+      "reason": "Fastest path to learning."
+    },
+    {
+      "seat": "Hormozi",
+      "amendment": "Measure contribution margin after full labour and acquisition cost.",
+      "adopted": true,
+      "reason": "Revenue alone does not prove unit economics."
+    },
+    {
+      "seat": "Martell",
+      "amendment": "Track founder judgement rate and time per report.",
+      "adopted": true,
+      "reason": "Tests whether the service can become a repeatable process."
+    },
+    {
+      "seat": "Wickman",
+      "amendment": "Add correction ownership and severity classification to the quality audit.",
+      "adopted": true,
+      "reason": "A zero-error count without correction controls is incomplete."
+    },
+    {
+      "seat": "Buffett",
+      "amendment": "Written data rights are a hard precondition.",
+      "adopted": true,
+      "reason": "Public access is not permission."
+    }
+  ],
+  "cheapest_test": "Manually sell 10 UPI-based due-diligence reports using only permission-cleared evidence.",
+  "revisit": "31 January 2027 with paid cases, conversion, contribution margin, delivery time, error rate, repeat use and written data permissions.",
+  "override_note": "WAIT because preferred strategy depends on unresolved data-rights and customer-demand prerequisites."
+}
